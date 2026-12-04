@@ -4,6 +4,19 @@
 # role:  lead | supervisor | contributor
 # tags:  slugs; display names live in _data/topics.yml
 
+- id: pub-adaptive-pluralistic-alignment
+  title: "Adaptive Pluralistic Alignment: A Pipeline for Dynamic Artificial Democracy"
+  authors: [Rachel Freedman]
+  role: lead
+  venue: International Association for Safe and Ethical AI (IASEAI 2027)
+  also_presented: ["BiAlign Workshop at NeurIPS 2026 (oral, top 15%)", Pluralistic Alignment Workshop at ICML 2026]
+  year: 2027
+  kind: conference
+  tags: [alignment, pluralistic-alignment, social-choice-theory]
+  links:
+    - { label: Paper, url: "https://arxiv.org/abs/2605.01642" }
+    - { label: ICML workshop page, url: "https://icml.cc/virtual/2026/75640" }
+
 - id: pub-reward-basis-decomposition-for-interpreting-preference
   title: Reward Basis Decomposition for Interpreting Preference Heterogeneity
   authors: [Mohamed I. Eldagla, Ifesi Onubogu, Prerana Rane, Harsh Sharma, Rachel Freedman]
@@ -11,6 +24,7 @@
   venue: InterpScience Workshop at NeurIPS 2026
   year: 2026
   kind: workshop
+  awards: ["Oral (top 5%)"]
   tags: [interpretability, reward-learning]
   links: []
 
@@ -27,20 +41,6 @@
     - { label: Paper, url: "https://openreview.net/forum?id=9OEy68av40" }
     - { label: arXiv, url: "https://arxiv.org/abs/2310.15288" }
     - { label: Code, url: "https://github.com/RachelFreedman/ATS" }
-
-- id: pub-adaptive-pluralistic-alignment
-  title: "Adaptive Pluralistic Alignment: A Pipeline for Dynamic Artificial Democracy"
-  authors: [Rachel Freedman]
-  role: lead
-  venue: BiAlign Workshop at NeurIPS 2026
-  also_presented: [Pluralistic Alignment Workshop at ICML 2026]
-  year: 2026
-  kind: workshop
-  awards: ["Oral (top 15%)"]
-  tags: [alignment, pluralistic-alignment, social-choice-theory]
-  links:
-    - { label: Paper, url: "https://arxiv.org/abs/2605.01642" }
-    - { label: ICML workshop page, url: "https://icml.cc/virtual/2026/75640" }
 
 - id: pub-open-problems-rlhf
   title: Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback
