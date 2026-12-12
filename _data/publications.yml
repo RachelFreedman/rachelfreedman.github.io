@@ -9,9 +9,10 @@
   authors: [Rachel Freedman]
   role: lead
   venue: International Association for Safe and Ethical AI (IASEAI 2027)
-  also_presented: ["BiAlign Workshop at NeurIPS 2026 (oral, top 15%)", Pluralistic Alignment Workshop at ICML 2026]
+  also_presented: ["BiAlign Workshop at NeurIPS 2026 (oral, top 10%)", Pluralistic Alignment Workshop at ICML 2026]
   year: 2027
   kind: conference
+  awards: [Best Paper Honorable Mention at BiAlign Workshop at NeurIPS 2026]
   tags: [alignment, pluralistic-alignment, social-choice-theory]
   links:
     - { label: Paper, url: "https://arxiv.org/abs/2605.01642" }
